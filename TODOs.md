@@ -7,7 +7,7 @@ Just a notepad of ideas I eventually want to implement.
 
 # Zsh
 
-* Make autosuggestions do a history search first, then default to autocompletion
+* ~Make autosuggestions do a history search first, then default to autocompletion~ unpleasant due to lag
 * Figure out how to display gray font even on tty for autosuggestions
 * Solve some symbols being truncated, eg symbols for git
 * Find a theme that has the general structure of jonathan etc, but with less clutter and less intrusive aesthetics, eg like af-magic but with the path being displayed above the prompt to save space for long commands.
