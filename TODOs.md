@@ -1,5 +1,9 @@
 Just a notepad of ideas I eventually want to implement.
 
+# General
+
+* Automate deployment, maybe use a tool like GNU stow for this
+
 # Initial Installation
 
 * Determine a minimal package list that I will always want installed
